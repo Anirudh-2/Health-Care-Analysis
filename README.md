@@ -89,7 +89,7 @@ healthcare-dashboard/
 
 ## 🙋‍♂️ Author
 
-**Sai Kiran**  
+** Anirudh **  
 For queries or suggestions, feel free to contact me.
 
 ---
